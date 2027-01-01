@@ -1,0 +1,10 @@
+.idea/
+__pycache__/
+*.h5
+*.pdf
+field.*
+*.zip
+chandata/
+exercise1/
+exercise2/
+Homework1/task1.2.py
