@@ -4,6 +4,10 @@ Most flows in engineering are turbulent: air over a car, water in a pipe, coolan
 
 <table>
   <tr>
+    <td align="center"><img src="figures/mean_velocity.png" width="400"><br><sub>Mean velocity across the channel</sub></td>
+    <td align="center"><img src="figures/reynolds_stresses.png" width="400"><br><sub>Reynolds stresses across the channel</sub></td>
+  </tr>
+  <tr>
     <td align="center"><img src="figures/stress_balance_Re950.png" width="400"><br><sub>Viscous and turbulent stress in a channel</sub></td>
     <td align="center"><img src="figures/turbulent_energy_budget_Re950.png" width="400"><br><sub>Turbulent energy budget</sub></td>
   </tr>
@@ -39,6 +43,9 @@ I also worked with a notebook from the course, `Homework2/hw2_reader.ipynb`, to 
 
 ## Main findings
 
+- **The mean velocity profile is flat in the middle and steep at the walls.** Turbulent mixing evens out the velocity in the centre, so most of the change happens in a thin layer near each wall.
+- **The strongest fluctuations are in the flow direction,** with sharp peaks close to both walls.
+- **The shear stress ⟨u'v'⟩ changes sign at the centre,** and the two components ⟨u'w'⟩ and ⟨v'w'⟩ stay close to zero, as expected from symmetry. Small differences between the two halves remain because only four snapshots were averaged.
 - **Near the wall, two stresses share the work.** Viscous stress is strongest at the wall, and turbulent stress takes over further out. Their sum follows a straight line.
 - **About 54% of the supplied energy feeds turbulence.** The other 46% is lost directly through the viscosity of the mean flow (channel flow at Re_τ ≈ 950).
 - **Turbulence is produced very close to the wall,** with a peak at about y⁺ = 11.
